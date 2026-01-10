@@ -11,8 +11,14 @@ public class App {
         TestCases tests = new TestCases(); // Initialize your test class
 
         //TODO: call your test case functions one after other here
-
+        System.out.println("TestCase01 Execution");
         tests.testCase01();
+        System.out.println("TestCase02 Execution");
+        tests.testCase02();
+        System.out.println("TestCase03 Execution");
+        tests.testCase03();
+        System.out.println("TestCase04 Execution");
+        tests.testCase04();
 
         //END Tests
 

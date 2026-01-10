@@ -1,5 +1,6 @@
 plugins {
     id 'java'
+    id 'application'
 }
 
 
@@ -35,4 +36,7 @@ dependencies {
 
 //test.dependsOn startScript
 
-mainClassName = 'demo.App'
+application {
+    mainClass = 'demo.App'
+}
+
