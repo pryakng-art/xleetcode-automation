@@ -37,6 +37,6 @@ dependencies {
 //test.dependsOn startScript
 
 application {
-    mainClass = 'demo.App'
+   mainClass = 'demo.App'
 }
 
