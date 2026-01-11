@@ -26,6 +26,7 @@ public class TestCases {
     ChromeDriver driver;
 
     public TestCases() {
+        /*initializing testcases */
         System.out.println("Constructor: TestCases");
 
         WebDriverManager.chromedriver().timeout(30).setup();
@@ -44,7 +45,8 @@ public class TestCases {
 
         // Set browser to maximize and wait
         driver.manage().window().maximize();
-        driver.manage().timeouts().implicitlyWait(30, TimeUnit.SECONDS);
+       // driver.manage().timeouts().implicitlyWait(30, TimeUnit.SECONDS);
+       driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(30));
 
     }
 
@@ -60,7 +62,9 @@ public class TestCases {
         driver.get("https://leetcode.com/");
         String currentURL = driver.getCurrentUrl();
         if (currentURL.contains("leetcode")) {
-            System.out.println("URL contains leetcode");
+ System.out.println("COMMAND: leetcode");
+    System.out.println("RESPONSE: Navigate");
+            //System.out.println("URL contains leetcode");
         } else {
             System.out.println("URL not contains leetcode");
         }
